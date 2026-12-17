@@ -1,0 +1,6289 @@
+[
+  {
+    "input": "this-domain-does-not-exist-xyz123.com",
+    "domain": "this-domain-does-not-exist-xyz123.com",
+    "url": "https://this-domain-does-not-exist-xyz123.com/",
+    "status": "unreachable",
+    "httpStatus": null,
+    "pageTitle": null,
+    "technologyCount": 0,
+    "technologyNames": null,
+    "technologies": [],
+    "byCategory": null,
+    "error": "ENOTFOUND",
+    "scrapedAt": "2026-12-17T12:16:04.688Z"
+  },
+  {
+    "input": "www.patagonia.com",
+    "domain": "patagonia.com",
+    "url": "https://www.patagonia.com/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "Patagonia Outdoor Clothing & Gear",
+    "technologyCount": 15,
+    "technologyNames": "Adobe; Amazon SES; Amazon Web Services; Anthropic; Apple iCloud Mail; Atlassian Cloud; Docker; DocuSign; Jamf; LogMeIn; Microsoft 365; Miro; OpenAI; Salesforce; Zoom",
+    "technologies": [
+      {
+        "name": "Adobe",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.adobe.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon SES",
+        "version": null,
+        "categories": [
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/ses/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon Web Services",
+        "version": null,
+        "categories": [
+          "PaaS"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/",
+        "source": "dns",
+        "evidence": "implied",
+        "impliedBy": "Amazon SES"
+      },
+      {
+        "name": "Anthropic",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://www.anthropic.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Apple iCloud Mail",
+        "version": null,
+        "categories": [
+          "Webmail"
+        ],
+        "confidence": 100,
+        "website": "https://www.apple.com/icloud/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Atlassian Cloud",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Docker",
+        "version": null,
+        "categories": [
+          "Containers"
+        ],
+        "confidence": 100,
+        "website": "https://www.docker.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.docusign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Jamf",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.jamf.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "LogMeIn",
+        "version": null,
+        "categories": [
+          "Remote access"
+        ],
+        "confidence": 100,
+        "website": "https://www.logmein.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Microsoft 365",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://www.microsoft.com/microsoft-365",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Miro",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://miro.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "OpenAI",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://openai.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Salesforce",
+        "version": null,
+        "categories": [
+          "CRM"
+        ],
+        "confidence": 100,
+        "website": "https://www.salesforce.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Zoom",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.zoom.com",
+        "source": "dns",
+        "evidence": "dns"
+      }
+    ],
+    "byCategory": {
+      "cms": null,
+      "ecommerce": null,
+      "themesAndPlugins": null,
+      "analytics": null,
+      "tagManagers": null,
+      "advertising": null,
+      "marketing": null,
+      "liveChat": null,
+      "payments": null,
+      "frameworks": null,
+      "languages": null,
+      "hosting": null,
+      "cdn": null,
+      "security": null,
+      "cookieCompliance": null,
+      "other": null,
+      "domainServices": "Adobe; Amazon SES; Amazon Web Services; Anthropic; Apple iCloud Mail; Atlassian Cloud; Docker; DocuSign; Jamf; LogMeIn; Microsoft 365; Miro; OpenAI; Salesforce; Zoom"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:04.950Z"
+  },
+  {
+    "input": "www.ebay.com",
+    "domain": "ebay.com",
+    "url": "https://www.ebay.com/",
+    "status": "blocked",
+    "httpStatus": 403,
+    "pageTitle": null,
+    "technologyCount": 0,
+    "technologyNames": null,
+    "technologies": [],
+    "byCategory": null,
+    "error": "HTTP 403",
+    "scrapedAt": "2026-12-17T12:16:05.523Z"
+  },
+  {
+    "input": "techcrunch.com",
+    "domain": "techcrunch.com",
+    "url": "https://techcrunch.com/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "TechCrunch | Startup and Technology News",
+    "technologyCount": 38,
+    "technologyNames": "Airtable; Anthropic; Apple iCloud Mail; Atlassian Cloud; Box; Cloudflare; Cloudflare DNS; DocuSign; Dropbox; Figma; GlobalSign; Google Tag Manager; HSTS; HTTP/3; HubSpot; Linkedin Insight Tag; Microsoft 365; MySQL; Open Graph; OpenAI; PHP; Priority Hints; reCAPTCHA; RSS; Sailthru; WordPress 7.1.5; WordPress Block Editor; WordPress VIP; Yahoo; Yoast SEO 25.1; Yoast SEO Premium 25.1; Zendesk; Facebook Pixel; Google Ads; Google Ads Conversion Tracking; Google Analytics; Microsoft Clarity; Twitter Ads",
+    "technologies": [
+      {
+        "name": "Airtable",
+        "version": null,
+        "categories": [
+          "Widgets"
+        ],
+        "confidence": 100,
+        "website": "https://www.airtable.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Anthropic",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://www.anthropic.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Apple iCloud Mail",
+        "version": null,
+        "categories": [
+          "Webmail"
+        ],
+        "confidence": 100,
+        "website": "https://www.apple.com/icloud/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Atlassian Cloud",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Box",
+        "version": null,
+        "categories": [
+          "Digital asset management"
+        ],
+        "confidence": 100,
+        "website": "https://www.box.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Cloudflare",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com",
+        "source": "website",
+        "evidence": "headers, dns"
+      },
+      {
+        "name": "Cloudflare DNS",
+        "version": null,
+        "categories": [
+          "Hosting"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com/application-services/products/dns/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.docusign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Dropbox",
+        "version": null,
+        "categories": [
+          "Digital asset management"
+        ],
+        "confidence": 100,
+        "website": "https://www.dropbox.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Figma",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.figma.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "GlobalSign",
+        "version": null,
+        "categories": [
+          "SSL/TLS certificate authorities"
+        ],
+        "confidence": 100,
+        "website": "https://www.globalsign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Tag Manager",
+        "version": null,
+        "categories": [
+          "Tag managers"
+        ],
+        "confidence": 100,
+        "website": "https://www.google.com/tagmanager",
+        "source": "website",
+        "evidence": "html, inline"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HTTP/3",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://httpwg.org/",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HubSpot",
+        "version": null,
+        "categories": [
+          "Marketing automation"
+        ],
+        "confidence": 100,
+        "website": "https://www.hubspot.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Linkedin Insight Tag",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 100,
+        "website": "https://business.linkedin.com/marketing-solutions/insight-tag",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Microsoft 365",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://www.microsoft.com/microsoft-365",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "MySQL",
+        "version": null,
+        "categories": [
+          "Databases"
+        ],
+        "confidence": 100,
+        "website": "https://mysql.com",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "WordPress"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "OpenAI",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://openai.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "PHP",
+        "version": null,
+        "categories": [
+          "Programming languages"
+        ],
+        "confidence": 100,
+        "website": "https://php.net",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "WordPress"
+      },
+      {
+        "name": "Priority Hints",
+        "version": null,
+        "categories": [
+          "Performance"
+        ],
+        "confidence": 100,
+        "website": "https://wicg.github.io/priority-hints/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "reCAPTCHA",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.google.com/recaptcha/",
+        "source": "website",
+        "evidence": "scriptSrc"
+      },
+      {
+        "name": "RSS",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.rssboard.org/rss-specification",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Sailthru",
+        "version": null,
+        "categories": [
+          "Marketing automation",
+          "Email",
+          "Personalisation"
+        ],
+        "confidence": 100,
+        "website": "https://www.sailthru.com",
+        "source": "website",
+        "evidence": "scriptSrc, dom, hint"
+      },
+      {
+        "name": "WordPress",
+        "version": "7.1.5",
+        "categories": [
+          "CMS",
+          "Blogs"
+        ],
+        "confidence": 100,
+        "website": "https://wordpress.org",
+        "source": "website",
+        "evidence": "meta, headers, dom"
+      },
+      {
+        "name": "WordPress Block Editor",
+        "version": null,
+        "categories": [
+          "Page builders"
+        ],
+        "confidence": 100,
+        "website": "https://wordpress.org/gutenberg/",
+        "source": "website",
+        "evidence": "html"
+      },
+      {
+        "name": "WordPress VIP",
+        "version": null,
+        "categories": [
+          "PaaS"
+        ],
+        "confidence": 100,
+        "website": "https://wpvip.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Yahoo",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.yahoo.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Yoast SEO",
+        "version": "25.1",
+        "categories": [
+          "SEO",
+          "WordPress plugins"
+        ],
+        "confidence": 100,
+        "website": "https://yoast.com/wordpress/plugins/seo/",
+        "source": "website",
+        "evidence": "html, dom"
+      },
+      {
+        "name": "Yoast SEO Premium",
+        "version": "25.1",
+        "categories": [
+          "SEO"
+        ],
+        "confidence": 100,
+        "website": "https://yoast.com/wordpress/plugins/seo/",
+        "source": "website",
+        "evidence": "html"
+      },
+      {
+        "name": "Zendesk",
+        "version": null,
+        "categories": [
+          "Documentation",
+          "Issue trackers",
+          "Live chat"
+        ],
+        "confidence": 100,
+        "website": "https://zendesk.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Facebook Pixel",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://facebook.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Google Ads",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://ads.google.com",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Google Ads Conversion Tracking"
+      },
+      {
+        "name": "Google Ads Conversion Tracking",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://support.google.com/google-ads/answer/1722022",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Google Analytics",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://google.com/analytics",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Microsoft Clarity",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://clarity.microsoft.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Twitter Ads",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://ads.twitter.com",
+        "source": "website",
+        "evidence": "tagManager"
+      }
+    ],
+    "byCategory": {
+      "cms": "WordPress; WordPress Block Editor",
+      "ecommerce": null,
+      "themesAndPlugins": "Yoast SEO",
+      "analytics": "Linkedin Insight Tag; Facebook Pixel; Google Ads Conversion Tracking; Google Analytics; Microsoft Clarity",
+      "tagManagers": "Google Tag Manager",
+      "advertising": "Google Ads; Twitter Ads",
+      "marketing": "Sailthru",
+      "liveChat": null,
+      "payments": null,
+      "frameworks": null,
+      "languages": "PHP",
+      "hosting": "WordPress VIP",
+      "cdn": "Cloudflare",
+      "security": "HSTS; reCAPTCHA",
+      "cookieCompliance": null,
+      "other": "HTTP/3; MySQL; Open Graph; Priority Hints; RSS; Yoast SEO; Yoast SEO Premium",
+      "domainServices": "Airtable; Anthropic; Apple iCloud Mail; Atlassian Cloud; Box; Cloudflare DNS; DocuSign; Dropbox; Figma; GlobalSign; HubSpot; Microsoft 365; OpenAI; Yahoo; Zendesk"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:05.503Z"
+  },
+  {
+    "input": "stripe.com",
+    "domain": "stripe.com",
+    "url": "https://stripe.com/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "Stripe | Financial Infrastructure to Grow Your Revenue",
+    "technologyCount": 28,
+    "technologyNames": "Amazon Route 53; Amazon S3; Amazon Web Services; Anthropic; Apple iCloud Mail; Atlassian Cloud; Canva; Cart Functionality; Cloudflare; Cursor; Docker; DocuSign; ElevenLabs; Google Workspace; HackerOne; HSTS; Linear; LiveRamp; Meta; Microsoft 365; Nginx; Notion; Open Graph; OpenAI; Postman; Priority Hints; Salesforce; Stripe",
+    "technologies": [
+      {
+        "name": "Amazon Route 53",
+        "version": null,
+        "categories": [
+          "Hosting"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/route53/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon S3",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/s3/",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Amazon Web Services",
+        "version": null,
+        "categories": [
+          "PaaS"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Anthropic",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://www.anthropic.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Apple iCloud Mail",
+        "version": null,
+        "categories": [
+          "Webmail"
+        ],
+        "confidence": 100,
+        "website": "https://www.apple.com/icloud/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Atlassian Cloud",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Canva",
+        "version": null,
+        "categories": [
+          "Page builders"
+        ],
+        "confidence": 100,
+        "website": "https://www.canva.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Cart Functionality",
+        "version": null,
+        "categories": [
+          "Ecommerce"
+        ],
+        "confidence": 100,
+        "website": "https://en.wikipedia.org/wiki/Shopping_cart_software",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Cloudflare",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Cursor",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://www.cursor.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Docker",
+        "version": null,
+        "categories": [
+          "Containers"
+        ],
+        "confidence": 100,
+        "website": "https://www.docker.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.docusign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "ElevenLabs",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://elevenlabs.io",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Workspace",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://workspace.google.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "HackerOne",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.hackerone.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Linear",
+        "version": null,
+        "categories": [
+          "CRM"
+        ],
+        "confidence": 100,
+        "website": "https://linear.fi/hinnasto",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "LiveRamp",
+        "version": null,
+        "categories": [
+          "Customer data platform"
+        ],
+        "confidence": 100,
+        "website": "https://liveramp.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Meta",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://about.meta.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Microsoft 365",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://www.microsoft.com/microsoft-365",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Nginx",
+        "version": null,
+        "categories": [
+          "Web servers",
+          "Reverse proxies"
+        ],
+        "confidence": 100,
+        "website": "https://nginx.org/en",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Notion",
+        "version": null,
+        "categories": [
+          "Page builders"
+        ],
+        "confidence": 100,
+        "website": "https://notion.so",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "OpenAI",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://openai.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Postman",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.postman.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Priority Hints",
+        "version": null,
+        "categories": [
+          "Performance"
+        ],
+        "confidence": 100,
+        "website": "https://wicg.github.io/priority-hints/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Salesforce",
+        "version": null,
+        "categories": [
+          "CRM"
+        ],
+        "confidence": 100,
+        "website": "https://www.salesforce.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Stripe",
+        "version": null,
+        "categories": [
+          "Payment processors"
+        ],
+        "confidence": 100,
+        "website": "https://stripe.com",
+        "source": "dns",
+        "evidence": "dns"
+      }
+    ],
+    "byCategory": {
+      "cms": null,
+      "ecommerce": "Cart Functionality",
+      "themesAndPlugins": null,
+      "analytics": null,
+      "tagManagers": null,
+      "advertising": null,
+      "marketing": null,
+      "liveChat": null,
+      "payments": null,
+      "frameworks": null,
+      "languages": null,
+      "hosting": "Nginx",
+      "cdn": "Amazon S3",
+      "security": "HSTS",
+      "cookieCompliance": null,
+      "other": "Open Graph; Priority Hints",
+      "domainServices": "Amazon Route 53; Amazon Web Services; Anthropic; Apple iCloud Mail; Atlassian Cloud; Canva; Cloudflare; Cursor; Docker; DocuSign; ElevenLabs; Google Workspace; HackerOne; Linear; LiveRamp; Meta; Microsoft 365; Notion; OpenAI; Postman; Salesforce; Stripe"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:05.703Z"
+  },
+  {
+    "input": "webflow.com",
+    "domain": "webflow.com",
+    "url": "https://webflow.com/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "Webflow: The agentic web platform for modern businesses",
+    "technologyCount": 50,
+    "technologyNames": "Amazon Route 53; Amazon S3; Amazon Web Services; Apple iCloud Mail; Atlassian Cloud; Box; cdnjs; Cloudflare; Docker; DocuSign; Drift; Dropbox; Google Font API; Google Hosted Libraries; Google Tag Manager; Google Workspace; HSTS; HTTP/3; HubSpot; Jamf; jQuery 3.5.1; jsDelivr; Linear; Linkedin Insight Tag; Loom; Mailgun; Mailjet; Meta; Miro; MongoDB Atlas; OneTrust; Open Graph; OpenAI; Postman; Priority Hints; Salesforce; Segment; Stripe; Swiper; Three.js; Webflow; Zendesk; Facebook Pixel; Google Ads; Google Ads Conversion Tracking; Google Analytics; Marketo; Microsoft Advertising; StackAdapt; Jetboost",
+    "technologies": [
+      {
+        "name": "Amazon Route 53",
+        "version": null,
+        "categories": [
+          "Hosting"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/route53/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon S3",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/s3/",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Amazon Web Services",
+        "version": null,
+        "categories": [
+          "PaaS"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Apple iCloud Mail",
+        "version": null,
+        "categories": [
+          "Webmail"
+        ],
+        "confidence": 100,
+        "website": "https://www.apple.com/icloud/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Atlassian Cloud",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Box",
+        "version": null,
+        "categories": [
+          "Digital asset management"
+        ],
+        "confidence": 100,
+        "website": "https://www.box.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "cdnjs",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://cdnjs.com",
+        "source": "website",
+        "evidence": "scriptSrc"
+      },
+      {
+        "name": "Cloudflare",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Docker",
+        "version": null,
+        "categories": [
+          "Containers"
+        ],
+        "confidence": 100,
+        "website": "https://www.docker.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.docusign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Drift",
+        "version": null,
+        "categories": [
+          "Live chat"
+        ],
+        "confidence": 100,
+        "website": "https://www.drift.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Dropbox",
+        "version": null,
+        "categories": [
+          "Digital asset management"
+        ],
+        "confidence": 100,
+        "website": "https://www.dropbox.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Font API",
+        "version": null,
+        "categories": [
+          "Font scripts"
+        ],
+        "confidence": 100,
+        "website": "https://fonts.google.com/",
+        "source": "website",
+        "evidence": "scriptSrc, dom"
+      },
+      {
+        "name": "Google Hosted Libraries",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://developers.google.com/speed/libraries",
+        "source": "website",
+        "evidence": "scriptSrc"
+      },
+      {
+        "name": "Google Tag Manager",
+        "version": null,
+        "categories": [
+          "Tag managers"
+        ],
+        "confidence": 100,
+        "website": "https://www.google.com/tagmanager",
+        "source": "website",
+        "evidence": "html"
+      },
+      {
+        "name": "Google Workspace",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://workspace.google.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HTTP/3",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://httpwg.org/",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HubSpot",
+        "version": null,
+        "categories": [
+          "Marketing automation"
+        ],
+        "confidence": 100,
+        "website": "https://www.hubspot.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Jamf",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.jamf.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "jQuery",
+        "version": "3.5.1",
+        "categories": [
+          "JavaScript libraries"
+        ],
+        "confidence": 100,
+        "website": "https://jquery.com",
+        "source": "website",
+        "evidence": "scriptSrc"
+      },
+      {
+        "name": "jsDelivr",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://www.jsdelivr.com/",
+        "source": "website",
+        "evidence": "scriptSrc, dom"
+      },
+      {
+        "name": "Linear",
+        "version": null,
+        "categories": [
+          "CRM"
+        ],
+        "confidence": 100,
+        "website": "https://linear.fi/hinnasto",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Linkedin Insight Tag",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 100,
+        "website": "https://business.linkedin.com/marketing-solutions/insight-tag",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Loom",
+        "version": null,
+        "categories": [
+          "Livestreaming"
+        ],
+        "confidence": 100,
+        "website": "https://www.loom.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Mailgun",
+        "version": null,
+        "categories": [
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://www.mailgun.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Mailjet",
+        "version": null,
+        "categories": [
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://www.mailjet.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Meta",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://about.meta.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Miro",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://miro.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "MongoDB Atlas",
+        "version": null,
+        "categories": [
+          "Databases"
+        ],
+        "confidence": 100,
+        "website": "https://www.mongodb.com/atlas",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "OneTrust",
+        "version": null,
+        "categories": [
+          "Cookie compliance"
+        ],
+        "confidence": 100,
+        "website": "https://www.onetrust.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "OpenAI",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://openai.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Postman",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.postman.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Priority Hints",
+        "version": null,
+        "categories": [
+          "Performance"
+        ],
+        "confidence": 100,
+        "website": "https://wicg.github.io/priority-hints/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Salesforce",
+        "version": null,
+        "categories": [
+          "CRM"
+        ],
+        "confidence": 100,
+        "website": "https://www.salesforce.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Segment",
+        "version": null,
+        "categories": [
+          "Customer data platform"
+        ],
+        "confidence": 100,
+        "website": "https://segment.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Stripe",
+        "version": null,
+        "categories": [
+          "Payment processors"
+        ],
+        "confidence": 100,
+        "website": "https://stripe.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Swiper",
+        "version": null,
+        "categories": [
+          "JavaScript libraries"
+        ],
+        "confidence": 100,
+        "website": "https://swiperjs.com",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Three.js",
+        "version": null,
+        "categories": [
+          "JavaScript graphics"
+        ],
+        "confidence": 100,
+        "website": "https://threejs.org",
+        "source": "website",
+        "evidence": "scriptSrc"
+      },
+      {
+        "name": "Webflow",
+        "version": null,
+        "categories": [
+          "Page builders"
+        ],
+        "confidence": 100,
+        "website": "https://webflow.com",
+        "source": "website",
+        "evidence": "meta, dom"
+      },
+      {
+        "name": "Zendesk",
+        "version": null,
+        "categories": [
+          "Documentation",
+          "Issue trackers",
+          "Live chat"
+        ],
+        "confidence": 100,
+        "website": "https://zendesk.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Facebook Pixel",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://facebook.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Google Ads",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://ads.google.com",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Google Ads Conversion Tracking"
+      },
+      {
+        "name": "Google Ads Conversion Tracking",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://support.google.com/google-ads/answer/1722022",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Google Analytics",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://google.com/analytics",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Marketo",
+        "version": null,
+        "categories": [
+          "Marketing automation"
+        ],
+        "confidence": 75,
+        "website": "https://www.marketo.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Microsoft Advertising",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://ads.microsoft.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "StackAdapt",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://www.stackadapt.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Jetboost",
+        "version": null,
+        "categories": [
+          "Widgets"
+        ],
+        "confidence": 50,
+        "website": "https://www.jetboost.io",
+        "source": "website",
+        "evidence": "inline"
+      }
+    ],
+    "byCategory": {
+      "cms": "Webflow",
+      "ecommerce": null,
+      "themesAndPlugins": null,
+      "analytics": "Linkedin Insight Tag; Facebook Pixel; Google Ads Conversion Tracking; Google Analytics",
+      "tagManagers": "Google Tag Manager",
+      "advertising": "Google Ads; Microsoft Advertising; StackAdapt",
+      "marketing": "Marketo",
+      "liveChat": null,
+      "payments": null,
+      "frameworks": "jQuery; Swiper",
+      "languages": null,
+      "hosting": null,
+      "cdn": "Amazon S3; cdnjs; Cloudflare; Google Hosted Libraries; jsDelivr",
+      "security": "HSTS",
+      "cookieCompliance": null,
+      "other": "Google Font API; HTTP/3; Open Graph; Priority Hints; Three.js; Jetboost",
+      "domainServices": "Amazon Route 53; Amazon Web Services; Apple iCloud Mail; Atlassian Cloud; Box; Docker; DocuSign; Drift; Dropbox; Google Workspace; HubSpot; Jamf; Linear; Loom; Mailgun; Mailjet; Meta; Miro; MongoDB Atlas; OneTrust; OpenAI; Postman; Salesforce; Segment; Stripe; Zendesk"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:05.899Z"
+  },
+  {
+    "input": "www.squarespace.com",
+    "domain": "squarespace.com",
+    "url": "https://www.squarespace.com/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "Website Builder – Easily Create Your Own Website — Squarespace",
+    "technologyCount": 35,
+    "technologyNames": "Ahrefs; Airtable; Anthropic; Atlassian Cloud; Autodesk; Box; Cursor; DocuSign; Dropbox; Google Tag Manager; Google Workspace; HackerOne; HSTS; Jamf; Linear; Meta; Microsoft 365; Open Graph; OpenAI; Priority Hints; Slack; Squarespace; Squarespace Commerce; TrustArc; Twilio; Wrike; Yahoo; Zendesk; DoubleClick Floodlight; Facebook Pixel; Google Ads; Google Ads Conversion Tracking; Google Analytics; Impact; Microsoft Advertising",
+    "technologies": [
+      {
+        "name": "Ahrefs",
+        "version": null,
+        "categories": [
+          "SEO",
+          "Analytics"
+        ],
+        "confidence": 100,
+        "website": "https://ahrefs.com",
+        "source": "dns",
+        "evidence": "verification"
+      },
+      {
+        "name": "Airtable",
+        "version": null,
+        "categories": [
+          "Widgets"
+        ],
+        "confidence": 100,
+        "website": "https://www.airtable.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Anthropic",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://www.anthropic.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Atlassian Cloud",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Autodesk",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.autodesk.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Box",
+        "version": null,
+        "categories": [
+          "Digital asset management"
+        ],
+        "confidence": 100,
+        "website": "https://www.box.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Cursor",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://www.cursor.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.docusign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Dropbox",
+        "version": null,
+        "categories": [
+          "Digital asset management"
+        ],
+        "confidence": 100,
+        "website": "https://www.dropbox.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Tag Manager",
+        "version": null,
+        "categories": [
+          "Tag managers"
+        ],
+        "confidence": 100,
+        "website": "https://www.google.com/tagmanager",
+        "source": "website",
+        "evidence": "html"
+      },
+      {
+        "name": "Google Workspace",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://workspace.google.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "HackerOne",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.hackerone.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Jamf",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.jamf.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Linear",
+        "version": null,
+        "categories": [
+          "CRM"
+        ],
+        "confidence": 100,
+        "website": "https://linear.fi/hinnasto",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Meta",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://about.meta.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Microsoft 365",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://www.microsoft.com/microsoft-365",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "OpenAI",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://openai.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Priority Hints",
+        "version": null,
+        "categories": [
+          "Performance"
+        ],
+        "confidence": 100,
+        "website": "https://wicg.github.io/priority-hints/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Slack",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://slack.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Squarespace",
+        "version": null,
+        "categories": [
+          "CMS"
+        ],
+        "confidence": 100,
+        "website": "https://www.squarespace.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Squarespace Commerce",
+        "version": null,
+        "categories": [
+          "Ecommerce"
+        ],
+        "confidence": 100,
+        "website": "https://www.squarespace.com/ecommerce-website",
+        "source": "website",
+        "evidence": "headers, inline"
+      },
+      {
+        "name": "TrustArc",
+        "version": null,
+        "categories": [
+          "Cookie compliance"
+        ],
+        "confidence": 100,
+        "website": "https://trustarc.com",
+        "source": "website",
+        "evidence": "inline, tagManager"
+      },
+      {
+        "name": "Twilio",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.twilio.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Wrike",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.wrike.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Yahoo",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.yahoo.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Zendesk",
+        "version": null,
+        "categories": [
+          "Documentation",
+          "Issue trackers",
+          "Live chat"
+        ],
+        "confidence": 100,
+        "website": "https://zendesk.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "DoubleClick Floodlight",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://support.google.com/ds/answer/6029713?hl=en",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Facebook Pixel",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://facebook.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Google Ads",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://ads.google.com",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Google Ads Conversion Tracking"
+      },
+      {
+        "name": "Google Ads Conversion Tracking",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://support.google.com/google-ads/answer/1722022",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Google Analytics",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://google.com/analytics",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Impact",
+        "version": null,
+        "categories": [
+          "Affiliate programs"
+        ],
+        "confidence": 75,
+        "website": "https://impact.com/",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Microsoft Advertising",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://ads.microsoft.com",
+        "source": "website",
+        "evidence": "tagManager"
+      }
+    ],
+    "byCategory": {
+      "cms": "Squarespace",
+      "ecommerce": "Squarespace Commerce",
+      "themesAndPlugins": null,
+      "analytics": "Facebook Pixel; Google Ads Conversion Tracking; Google Analytics",
+      "tagManagers": "Google Tag Manager",
+      "advertising": "DoubleClick Floodlight; Google Ads; Impact; Microsoft Advertising",
+      "marketing": null,
+      "liveChat": null,
+      "payments": null,
+      "frameworks": null,
+      "languages": null,
+      "hosting": null,
+      "cdn": null,
+      "security": "HSTS",
+      "cookieCompliance": "TrustArc",
+      "other": "Open Graph; Priority Hints",
+      "domainServices": "Ahrefs; Airtable; Anthropic; Atlassian Cloud; Autodesk; Box; Cursor; DocuSign; Dropbox; Google Workspace; HackerOne; Jamf; Linear; Meta; Microsoft 365; OpenAI; Slack; Twilio; Wrike; Yahoo; Zendesk"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:06.157Z"
+  },
+  {
+    "input": "www.bbc.co.uk",
+    "domain": "bbc.co.uk",
+    "url": "https://www.bbc.co.uk/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "BBC - Home",
+    "technologyCount": 19,
+    "technologyNames": "Adobe; Apple iCloud Mail; Atlassian Cloud; Box; Docker; DocuSign; Dropbox; Emotion; HSTS; HTTP/3; Jamf; Loadable-Components; MongoDB Atlas; Open Graph; Priority Hints; PWA; Slack; Varnish; Yahoo",
+    "technologies": [
+      {
+        "name": "Adobe",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.adobe.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Apple iCloud Mail",
+        "version": null,
+        "categories": [
+          "Webmail"
+        ],
+        "confidence": 100,
+        "website": "https://www.apple.com/icloud/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Atlassian Cloud",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Box",
+        "version": null,
+        "categories": [
+          "Digital asset management"
+        ],
+        "confidence": 100,
+        "website": "https://www.box.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Docker",
+        "version": null,
+        "categories": [
+          "Containers"
+        ],
+        "confidence": 100,
+        "website": "https://www.docker.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.docusign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Dropbox",
+        "version": null,
+        "categories": [
+          "Digital asset management"
+        ],
+        "confidence": 100,
+        "website": "https://www.dropbox.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Emotion",
+        "version": null,
+        "categories": [
+          "JavaScript frameworks",
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://emotion.sh",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HTTP/3",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://httpwg.org/",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Jamf",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.jamf.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Loadable-Components",
+        "version": null,
+        "categories": [
+          "JavaScript libraries"
+        ],
+        "confidence": 100,
+        "website": "https://github.com/gregberge/loadable-components",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "MongoDB Atlas",
+        "version": null,
+        "categories": [
+          "Databases"
+        ],
+        "confidence": 100,
+        "website": "https://www.mongodb.com/atlas",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Priority Hints",
+        "version": null,
+        "categories": [
+          "Performance"
+        ],
+        "confidence": 100,
+        "website": "https://wicg.github.io/priority-hints/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "PWA",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://web.dev/progressive-web-apps/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Slack",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://slack.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Varnish",
+        "version": null,
+        "categories": [
+          "Caching"
+        ],
+        "confidence": 100,
+        "website": "https://www.varnish-cache.org",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Yahoo",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.yahoo.com",
+        "source": "dns",
+        "evidence": "dns"
+      }
+    ],
+    "byCategory": {
+      "cms": null,
+      "ecommerce": null,
+      "themesAndPlugins": null,
+      "analytics": null,
+      "tagManagers": null,
+      "advertising": null,
+      "marketing": null,
+      "liveChat": null,
+      "payments": null,
+      "frameworks": "Emotion; Loadable-Components",
+      "languages": null,
+      "hosting": null,
+      "cdn": null,
+      "security": "HSTS",
+      "cookieCompliance": null,
+      "other": "Emotion; HTTP/3; Open Graph; Priority Hints; PWA; Varnish",
+      "domainServices": "Adobe; Apple iCloud Mail; Atlassian Cloud; Box; Docker; DocuSign; Dropbox; Jamf; MongoDB Atlas; Slack; Yahoo"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:06.504Z"
+  },
+  {
+    "input": "www.shopify.com",
+    "domain": "shopify.com",
+    "url": "https://www.shopify.com/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "Shopify: The All-in-One Commerce Platform for Businesses - Shopify",
+    "technologyCount": 32,
+    "technologyNames": "Adobe; Amazon SES; Amazon Web Services; Apple iCloud Mail; Atlassian Cloud; Autodesk; Cart Functionality; Cloudflare; DocuSign; Drift; GlobalSign; Google Workspace; HSTS; HTTP/3; Linear; LiveRamp; Meta; Microsoft 365; MongoDB Atlas; Open Graph; OpenAI; Priority Hints; Proton Mail; Sendgrid; Stripe; Tailwind CSS; TeamViewer; Twilio; Yahoo; Zapier; Zendesk; Google Tag Manager",
+    "technologies": [
+      {
+        "name": "Adobe",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.adobe.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon SES",
+        "version": null,
+        "categories": [
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/ses/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon Web Services",
+        "version": null,
+        "categories": [
+          "PaaS"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/",
+        "source": "dns",
+        "evidence": "implied",
+        "impliedBy": "Amazon SES"
+      },
+      {
+        "name": "Apple iCloud Mail",
+        "version": null,
+        "categories": [
+          "Webmail"
+        ],
+        "confidence": 100,
+        "website": "https://www.apple.com/icloud/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Atlassian Cloud",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Autodesk",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.autodesk.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Cart Functionality",
+        "version": null,
+        "categories": [
+          "Ecommerce"
+        ],
+        "confidence": 100,
+        "website": "https://en.wikipedia.org/wiki/Shopping_cart_software",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Cloudflare",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com",
+        "source": "website",
+        "evidence": "headers, dns"
+      },
+      {
+        "name": "DocuSign",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.docusign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Drift",
+        "version": null,
+        "categories": [
+          "Live chat"
+        ],
+        "confidence": 100,
+        "website": "https://www.drift.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "GlobalSign",
+        "version": null,
+        "categories": [
+          "SSL/TLS certificate authorities"
+        ],
+        "confidence": 100,
+        "website": "https://www.globalsign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Workspace",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://workspace.google.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HTTP/3",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://httpwg.org/",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Linear",
+        "version": null,
+        "categories": [
+          "CRM"
+        ],
+        "confidence": 100,
+        "website": "https://linear.fi/hinnasto",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "LiveRamp",
+        "version": null,
+        "categories": [
+          "Customer data platform"
+        ],
+        "confidence": 100,
+        "website": "https://liveramp.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Meta",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://about.meta.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Microsoft 365",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://www.microsoft.com/microsoft-365",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "MongoDB Atlas",
+        "version": null,
+        "categories": [
+          "Databases"
+        ],
+        "confidence": 100,
+        "website": "https://www.mongodb.com/atlas",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "OpenAI",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://openai.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Priority Hints",
+        "version": null,
+        "categories": [
+          "Performance"
+        ],
+        "confidence": 100,
+        "website": "https://wicg.github.io/priority-hints/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Proton Mail",
+        "version": null,
+        "categories": [
+          "Webmail"
+        ],
+        "confidence": 100,
+        "website": "https://proton.me/mail",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Sendgrid",
+        "version": null,
+        "categories": [
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://sendgrid.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Stripe",
+        "version": null,
+        "categories": [
+          "Payment processors"
+        ],
+        "confidence": 100,
+        "website": "https://stripe.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Tailwind CSS",
+        "version": null,
+        "categories": [
+          "UI frameworks"
+        ],
+        "confidence": 100,
+        "website": "https://tailwindcss.com/",
+        "source": "website",
+        "evidence": "css"
+      },
+      {
+        "name": "TeamViewer",
+        "version": null,
+        "categories": [
+          "Network devices",
+          "Control systems"
+        ],
+        "confidence": 100,
+        "website": "https://monitis.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Twilio",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.twilio.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Yahoo",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.yahoo.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Zapier",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://zapier.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Zendesk",
+        "version": null,
+        "categories": [
+          "Documentation",
+          "Issue trackers",
+          "Live chat"
+        ],
+        "confidence": 100,
+        "website": "https://zendesk.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Tag Manager",
+        "version": null,
+        "categories": [
+          "Tag managers"
+        ],
+        "confidence": 50,
+        "website": "https://www.google.com/tagmanager",
+        "source": "website",
+        "evidence": "hint"
+      }
+    ],
+    "byCategory": {
+      "cms": null,
+      "ecommerce": "Cart Functionality",
+      "themesAndPlugins": null,
+      "analytics": null,
+      "tagManagers": "Google Tag Manager",
+      "advertising": null,
+      "marketing": null,
+      "liveChat": null,
+      "payments": null,
+      "frameworks": "Tailwind CSS",
+      "languages": null,
+      "hosting": null,
+      "cdn": "Cloudflare",
+      "security": "HSTS",
+      "cookieCompliance": null,
+      "other": "HTTP/3; Open Graph; Priority Hints",
+      "domainServices": "Adobe; Amazon SES; Amazon Web Services; Apple iCloud Mail; Atlassian Cloud; Autodesk; DocuSign; Drift; GlobalSign; Google Workspace; Linear; LiveRamp; Meta; Microsoft 365; MongoDB Atlas; OpenAI; Proton Mail; Sendgrid; Stripe; TeamViewer; Twilio; Yahoo; Zapier; Zendesk"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:06.746Z"
+  },
+  {
+    "input": "www.notion.so",
+    "domain": "notion.so",
+    "url": "https://www.notion.com/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "A shared brain for your team and agents | Notion",
+    "technologyCount": 18,
+    "technologyNames": "Algolia; Cloudflare; Cloudflare Bot Management; Cloudflare DNS; Contentful; hCaptcha; HSTS; Linkedin Ads; Linkedin Insight Tag; Meta; Naver Analytics; Next.js; Open Graph; Priority Hints; React; Vercel; Webpack; Turbopack",
+    "technologies": [
+      {
+        "name": "Algolia",
+        "version": null,
+        "categories": [
+          "Search engines"
+        ],
+        "confidence": 100,
+        "website": "https://www.algolia.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Cloudflare",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com",
+        "source": "website",
+        "evidence": "headers, dns"
+      },
+      {
+        "name": "Cloudflare Bot Management",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com/en-gb/products/bot-management/",
+        "source": "website",
+        "evidence": "cookies"
+      },
+      {
+        "name": "Cloudflare DNS",
+        "version": null,
+        "categories": [
+          "Hosting"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com/application-services/products/dns/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Contentful",
+        "version": null,
+        "categories": [
+          "CMS"
+        ],
+        "confidence": 100,
+        "website": "https://www.contentful.com",
+        "source": "website",
+        "evidence": "html"
+      },
+      {
+        "name": "hCaptcha",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.hcaptcha.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Linkedin Ads",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 100,
+        "website": "https://business.linkedin.com/marketing-solutions/ads",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Linkedin Insight Tag",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 100,
+        "website": "https://business.linkedin.com/marketing-solutions/insight-tag",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Meta",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://about.meta.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Naver Analytics",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 100,
+        "website": "https://analytics.naver.com",
+        "source": "dns",
+        "evidence": "verification"
+      },
+      {
+        "name": "Next.js",
+        "version": null,
+        "categories": [
+          "JavaScript frameworks",
+          "Web frameworks",
+          "Web servers",
+          "Static site generator"
+        ],
+        "confidence": 100,
+        "website": "https://nextjs.org",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Priority Hints",
+        "version": null,
+        "categories": [
+          "Performance"
+        ],
+        "confidence": 100,
+        "website": "https://wicg.github.io/priority-hints/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "React",
+        "version": null,
+        "categories": [
+          "JavaScript frameworks"
+        ],
+        "confidence": 100,
+        "website": "https://reactjs.org",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Next.js"
+      },
+      {
+        "name": "Vercel",
+        "version": null,
+        "categories": [
+          "PaaS"
+        ],
+        "confidence": 100,
+        "website": "https://vercel.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Webpack",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://webpack.js.org/",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Next.js"
+      },
+      {
+        "name": "Turbopack",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 50,
+        "website": "https://nextjs.org/docs/app/api-reference/turbopack",
+        "source": "website",
+        "evidence": "inline"
+      }
+    ],
+    "byCategory": {
+      "cms": "Contentful",
+      "ecommerce": null,
+      "themesAndPlugins": null,
+      "analytics": "Linkedin Insight Tag",
+      "tagManagers": null,
+      "advertising": "Linkedin Ads",
+      "marketing": null,
+      "liveChat": null,
+      "payments": null,
+      "frameworks": "Next.js; React",
+      "languages": null,
+      "hosting": "Next.js; Vercel",
+      "cdn": "Cloudflare",
+      "security": "Cloudflare Bot Management; hCaptcha; HSTS",
+      "cookieCompliance": null,
+      "other": "Algolia; Open Graph; Priority Hints; Webpack; Turbopack",
+      "domainServices": "Cloudflare DNS; Meta; Naver Analytics"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:06.887Z"
+  },
+  {
+    "input": "www.hubspot.com",
+    "domain": "hubspot.com",
+    "url": "https://www.hubspot.com/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "HubSpot | Software & Tools for your Business - Homepage",
+    "technologyCount": 47,
+    "technologyNames": "Adobe; Apple iCloud Mail; Atlassian Cloud; Atlassian Statuspage; Canva; Cloudflare; Cloudflare Bot Management; Cloudflare Browser Insights; Cloudflare DNS; Cursor; Detectify; DocuSign; ElevenLabs; Figma; Google Analytics; HackerOne; HSTS; HubSpot; HubSpot CMS Hub; Intellimize; Jamf; JetBrains; Lightbox; Linkedin Insight Tag; Meta; Microsoft 365; Notion; OneTrust; Open Graph; OpenAI; Priority Hints; Smartsheet; Stripe; Yahoo; Zapier; Zoom; Facebook Pixel; Google Ads; Google Ads Conversion Tracking; Hotjar; Impact; Microsoft Advertising; Mountain; Podsights; TikTok Pixel; Twitter Ads; Google Tag Manager",
+    "technologies": [
+      {
+        "name": "Adobe",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.adobe.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Apple iCloud Mail",
+        "version": null,
+        "categories": [
+          "Webmail"
+        ],
+        "confidence": 100,
+        "website": "https://www.apple.com/icloud/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Atlassian Cloud",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Atlassian Statuspage",
+        "version": null,
+        "categories": [
+          "Issue trackers",
+          "PaaS"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com/software/statuspage",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Canva",
+        "version": null,
+        "categories": [
+          "Page builders"
+        ],
+        "confidence": 100,
+        "website": "https://www.canva.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Cloudflare",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com",
+        "source": "website",
+        "evidence": "headers, dns"
+      },
+      {
+        "name": "Cloudflare Bot Management",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com/en-gb/products/bot-management/",
+        "source": "website",
+        "evidence": "cookies"
+      },
+      {
+        "name": "Cloudflare Browser Insights",
+        "version": null,
+        "categories": [
+          "Analytics",
+          "RUM"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com",
+        "source": "website",
+        "evidence": "scriptSrc"
+      },
+      {
+        "name": "Cloudflare DNS",
+        "version": null,
+        "categories": [
+          "Hosting"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com/application-services/products/dns/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Cursor",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://www.cursor.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Detectify",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://detectify.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.docusign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "ElevenLabs",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://elevenlabs.io",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Figma",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.figma.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Analytics",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 100,
+        "website": "https://google.com/analytics",
+        "source": "website",
+        "evidence": "hint, tagManager"
+      },
+      {
+        "name": "HackerOne",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.hackerone.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HubSpot",
+        "version": null,
+        "categories": [
+          "Marketing automation"
+        ],
+        "confidence": 100,
+        "website": "https://www.hubspot.com",
+        "source": "website",
+        "evidence": "dns, hint"
+      },
+      {
+        "name": "HubSpot CMS Hub",
+        "version": null,
+        "categories": [
+          "CMS"
+        ],
+        "confidence": 100,
+        "website": "https://www.hubspot.com/products/cms",
+        "source": "website",
+        "evidence": "meta, headers"
+      },
+      {
+        "name": "Intellimize",
+        "version": null,
+        "categories": [
+          "A/B Testing",
+          "Personalisation"
+        ],
+        "confidence": 100,
+        "website": "https://www.intellimize.com",
+        "source": "website",
+        "evidence": "scriptSrc"
+      },
+      {
+        "name": "Jamf",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.jamf.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "JetBrains",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.jetbrains.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Lightbox",
+        "version": null,
+        "categories": [
+          "JavaScript libraries"
+        ],
+        "confidence": 100,
+        "website": "https://lokeshdhakar.com/projects/lightbox2/",
+        "source": "website",
+        "evidence": "scriptSrc"
+      },
+      {
+        "name": "Linkedin Insight Tag",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 100,
+        "website": "https://business.linkedin.com/marketing-solutions/insight-tag",
+        "source": "website",
+        "evidence": "headers, tagManager"
+      },
+      {
+        "name": "Meta",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://about.meta.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Microsoft 365",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://www.microsoft.com/microsoft-365",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Notion",
+        "version": null,
+        "categories": [
+          "Page builders"
+        ],
+        "confidence": 100,
+        "website": "https://notion.so",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "OneTrust",
+        "version": null,
+        "categories": [
+          "Cookie compliance"
+        ],
+        "confidence": 100,
+        "website": "https://www.onetrust.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "OpenAI",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://openai.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Priority Hints",
+        "version": null,
+        "categories": [
+          "Performance"
+        ],
+        "confidence": 100,
+        "website": "https://wicg.github.io/priority-hints/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Smartsheet",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.smartsheet.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Stripe",
+        "version": null,
+        "categories": [
+          "Payment processors"
+        ],
+        "confidence": 100,
+        "website": "https://stripe.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Yahoo",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.yahoo.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Zapier",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://zapier.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Zoom",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.zoom.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Facebook Pixel",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://facebook.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Google Ads",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://ads.google.com",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Google Ads Conversion Tracking"
+      },
+      {
+        "name": "Google Ads Conversion Tracking",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://support.google.com/google-ads/answer/1722022",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Hotjar",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://www.hotjar.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Impact",
+        "version": null,
+        "categories": [
+          "Affiliate programs"
+        ],
+        "confidence": 75,
+        "website": "https://impact.com/",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Microsoft Advertising",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://ads.microsoft.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Mountain",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://mountain.com/",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Podsights",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://podsights.com/",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "TikTok Pixel",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://ads.tiktok.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Twitter Ads",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://ads.twitter.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Google Tag Manager",
+        "version": null,
+        "categories": [
+          "Tag managers"
+        ],
+        "confidence": 50,
+        "website": "https://www.google.com/tagmanager",
+        "source": "website",
+        "evidence": "hint"
+      }
+    ],
+    "byCategory": {
+      "cms": "HubSpot CMS Hub",
+      "ecommerce": null,
+      "themesAndPlugins": null,
+      "analytics": "Cloudflare Browser Insights; Google Analytics; Linkedin Insight Tag; Facebook Pixel; Google Ads Conversion Tracking; Hotjar; TikTok Pixel",
+      "tagManagers": "Google Tag Manager",
+      "advertising": "Google Ads; Impact; Microsoft Advertising; Mountain; Podsights; Twitter Ads",
+      "marketing": "HubSpot; Intellimize",
+      "liveChat": null,
+      "payments": null,
+      "frameworks": "Lightbox",
+      "languages": null,
+      "hosting": null,
+      "cdn": "Cloudflare",
+      "security": "Cloudflare Bot Management; HSTS",
+      "cookieCompliance": null,
+      "other": "Open Graph; Priority Hints",
+      "domainServices": "Adobe; Apple iCloud Mail; Atlassian Cloud; Atlassian Statuspage; Canva; Cloudflare DNS; Cursor; Detectify; DocuSign; ElevenLabs; Figma; HackerOne; Jamf; JetBrains; Meta; Microsoft 365; Notion; OneTrust; OpenAI; Smartsheet; Stripe; Yahoo; Zapier; Zoom"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:07.328Z"
+  },
+  {
+    "input": "www.zendesk.com",
+    "domain": "zendesk.com",
+    "url": "https://www.zendesk.com/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "AI-Powered Customer Service Platform | Zendesk",
+    "technologyCount": 40,
+    "technologyNames": "Adobe; Amazon Route 53; Amazon Web Services; Apple iCloud Mail; Atlassian Cloud; Box; Canva; Cloudflare; Cloudflare Bot Management; Cursor; Docker; DocuSign; ElevenLabs; Figma; Google Tag Manager; Google Workspace; HSTS; HubSpot; Jamf; Linkedin Insight Tag; Microsoft 365; Miro; MongoDB Atlas; Naver Analytics; OneTrust; Open Graph; OpenAI; Priority Hints; React; Segment; Smartsheet; styled-components 5.3.11; Uber; DoubleClick Floodlight; Facebook Pixel; Google Ads; Google Ads Conversion Tracking; Google Analytics; Marketo; Microsoft Advertising",
+    "technologies": [
+      {
+        "name": "Adobe",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.adobe.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon Route 53",
+        "version": null,
+        "categories": [
+          "Hosting"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/route53/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon Web Services",
+        "version": null,
+        "categories": [
+          "PaaS"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Apple iCloud Mail",
+        "version": null,
+        "categories": [
+          "Webmail"
+        ],
+        "confidence": 100,
+        "website": "https://www.apple.com/icloud/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Atlassian Cloud",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Box",
+        "version": null,
+        "categories": [
+          "Digital asset management"
+        ],
+        "confidence": 100,
+        "website": "https://www.box.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Canva",
+        "version": null,
+        "categories": [
+          "Page builders"
+        ],
+        "confidence": 100,
+        "website": "https://www.canva.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Cloudflare",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Cloudflare Bot Management",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com/en-gb/products/bot-management/",
+        "source": "website",
+        "evidence": "cookies"
+      },
+      {
+        "name": "Cursor",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://www.cursor.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Docker",
+        "version": null,
+        "categories": [
+          "Containers"
+        ],
+        "confidence": 100,
+        "website": "https://www.docker.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.docusign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "ElevenLabs",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://elevenlabs.io",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Figma",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.figma.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Tag Manager",
+        "version": null,
+        "categories": [
+          "Tag managers"
+        ],
+        "confidence": 100,
+        "website": "https://www.google.com/tagmanager",
+        "source": "website",
+        "evidence": "inline"
+      },
+      {
+        "name": "Google Workspace",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://workspace.google.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HubSpot",
+        "version": null,
+        "categories": [
+          "Marketing automation"
+        ],
+        "confidence": 100,
+        "website": "https://www.hubspot.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Jamf",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.jamf.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Linkedin Insight Tag",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 100,
+        "website": "https://business.linkedin.com/marketing-solutions/insight-tag",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Microsoft 365",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://www.microsoft.com/microsoft-365",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Miro",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://miro.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "MongoDB Atlas",
+        "version": null,
+        "categories": [
+          "Databases"
+        ],
+        "confidence": 100,
+        "website": "https://www.mongodb.com/atlas",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Naver Analytics",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 100,
+        "website": "https://analytics.naver.com",
+        "source": "website",
+        "evidence": "verification, tagManager"
+      },
+      {
+        "name": "OneTrust",
+        "version": null,
+        "categories": [
+          "Cookie compliance"
+        ],
+        "confidence": 100,
+        "website": "https://www.onetrust.com",
+        "source": "website",
+        "evidence": "dns, inline, tagManager"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "OpenAI",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://openai.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Priority Hints",
+        "version": null,
+        "categories": [
+          "Performance"
+        ],
+        "confidence": 100,
+        "website": "https://wicg.github.io/priority-hints/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "React",
+        "version": null,
+        "categories": [
+          "JavaScript frameworks"
+        ],
+        "confidence": 100,
+        "website": "https://reactjs.org",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "styled-components"
+      },
+      {
+        "name": "Segment",
+        "version": null,
+        "categories": [
+          "Customer data platform"
+        ],
+        "confidence": 100,
+        "website": "https://segment.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Smartsheet",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.smartsheet.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "styled-components",
+        "version": "5.3.11",
+        "categories": [
+          "JavaScript frameworks",
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://styled-components.com",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Uber",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.uber.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "DoubleClick Floodlight",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://support.google.com/ds/answer/6029713?hl=en",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Facebook Pixel",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://facebook.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Google Ads",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://ads.google.com",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Google Ads Conversion Tracking"
+      },
+      {
+        "name": "Google Ads Conversion Tracking",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://support.google.com/google-ads/answer/1722022",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Google Analytics",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://google.com/analytics",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Marketo",
+        "version": null,
+        "categories": [
+          "Marketing automation"
+        ],
+        "confidence": 75,
+        "website": "https://www.marketo.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Microsoft Advertising",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://ads.microsoft.com",
+        "source": "website",
+        "evidence": "tagManager"
+      }
+    ],
+    "byCategory": {
+      "cms": null,
+      "ecommerce": null,
+      "themesAndPlugins": null,
+      "analytics": "Linkedin Insight Tag; Naver Analytics; Facebook Pixel; Google Ads Conversion Tracking; Google Analytics",
+      "tagManagers": "Google Tag Manager",
+      "advertising": "DoubleClick Floodlight; Google Ads; Microsoft Advertising",
+      "marketing": "Marketo",
+      "liveChat": null,
+      "payments": null,
+      "frameworks": "React; styled-components",
+      "languages": null,
+      "hosting": null,
+      "cdn": "Cloudflare",
+      "security": "Cloudflare Bot Management; HSTS",
+      "cookieCompliance": "OneTrust",
+      "other": "Open Graph; Priority Hints; styled-components",
+      "domainServices": "Adobe; Amazon Route 53; Amazon Web Services; Apple iCloud Mail; Atlassian Cloud; Box; Canva; Cursor; Docker; DocuSign; ElevenLabs; Figma; Google Workspace; HubSpot; Jamf; Microsoft 365; Miro; MongoDB Atlas; OpenAI; Segment; Smartsheet; Uber"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:07.531Z"
+  },
+  {
+    "input": "www.allbirds.com",
+    "domain": "allbirds.com",
+    "url": "https://www.allbirds.com/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "Allbirds: Comfortable, Sustainable Shoes & Apparel",
+    "technologyCount": 25,
+    "technologyNames": "Apple iCloud Mail; Apple Pay; Cloudflare; Cursor; DocuSign; Google Tag Manager; HSTS; HTTP/3; Microsoft 365; Miro; Open Graph; PayPal; Priority Hints; Shopify; Swiper; Adalyser; Facebook Pixel; Google Ads; Google Ads Conversion Tracking; Google Analytics; Microsoft Advertising; TikTok Pixel; Attentive; Microsoft Clarity; Shop Pay",
+    "technologies": [
+      {
+        "name": "Apple iCloud Mail",
+        "version": null,
+        "categories": [
+          "Webmail"
+        ],
+        "confidence": 100,
+        "website": "https://www.apple.com/icloud/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Apple Pay",
+        "version": null,
+        "categories": [
+          "Payment processors"
+        ],
+        "confidence": 100,
+        "website": "https://www.apple.com/apple-pay",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Cloudflare",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Cursor",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://www.cursor.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.docusign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Tag Manager",
+        "version": null,
+        "categories": [
+          "Tag managers"
+        ],
+        "confidence": 100,
+        "website": "https://www.google.com/tagmanager",
+        "source": "website",
+        "evidence": "html, inline"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HTTP/3",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://httpwg.org/",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Microsoft 365",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://www.microsoft.com/microsoft-365",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Miro",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://miro.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "PayPal",
+        "version": null,
+        "categories": [
+          "Payment processors"
+        ],
+        "confidence": 100,
+        "website": "https://paypal.com",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Priority Hints",
+        "version": null,
+        "categories": [
+          "Performance"
+        ],
+        "confidence": 100,
+        "website": "https://wicg.github.io/priority-hints/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Shopify",
+        "version": null,
+        "categories": [
+          "Ecommerce"
+        ],
+        "confidence": 100,
+        "website": "https://shopify.com",
+        "source": "website",
+        "evidence": "scriptSrc, meta, inline"
+      },
+      {
+        "name": "Swiper",
+        "version": null,
+        "categories": [
+          "JavaScript libraries"
+        ],
+        "confidence": 100,
+        "website": "https://swiperjs.com",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Adalyser",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://adalyser.com/",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Facebook Pixel",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://facebook.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Google Ads",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://ads.google.com",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Google Ads Conversion Tracking"
+      },
+      {
+        "name": "Google Ads Conversion Tracking",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://support.google.com/google-ads/answer/1722022",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Google Analytics",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://google.com/analytics",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Microsoft Advertising",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 75,
+        "website": "https://ads.microsoft.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "TikTok Pixel",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://ads.tiktok.com",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Attentive",
+        "version": null,
+        "categories": [
+          "Personalisation"
+        ],
+        "confidence": 50,
+        "website": "https://www.attentivemobile.com",
+        "source": "website",
+        "evidence": "inline"
+      },
+      {
+        "name": "Microsoft Clarity",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 50,
+        "website": "https://clarity.microsoft.com",
+        "source": "website",
+        "evidence": "inline"
+      },
+      {
+        "name": "Shop Pay",
+        "version": null,
+        "categories": [
+          "Payment processors"
+        ],
+        "confidence": 50,
+        "website": "https://shop.app",
+        "source": "website",
+        "evidence": "inline"
+      }
+    ],
+    "byCategory": {
+      "cms": null,
+      "ecommerce": "Shopify",
+      "themesAndPlugins": null,
+      "analytics": "Facebook Pixel; Google Ads Conversion Tracking; Google Analytics; TikTok Pixel; Microsoft Clarity",
+      "tagManagers": "Google Tag Manager",
+      "advertising": "Adalyser; Google Ads; Microsoft Advertising",
+      "marketing": "Attentive",
+      "liveChat": null,
+      "payments": "Apple Pay; PayPal; Shop Pay",
+      "frameworks": "Swiper",
+      "languages": null,
+      "hosting": null,
+      "cdn": "Cloudflare",
+      "security": "HSTS",
+      "cookieCompliance": null,
+      "other": "HTTP/3; Open Graph; Priority Hints",
+      "domainServices": "Apple iCloud Mail; Cursor; DocuSign; Microsoft 365; Miro"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:08.456Z"
+  },
+  {
+    "input": "wordpress.org",
+    "domain": "wordpress.org",
+    "url": "https://wordpress.org/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "Blog Tool, Publishing Platform, and CMS | WordPress.org",
+    "technologyCount": 13,
+    "technologyNames": "Google Tag Manager; Gutenberg 24.6.0; HSTS; MySQL; Nginx; Open Graph; PHP; Priority Hints; RSS; WordPress 7.3; WordPress Block Editor; WordPress Site Editor; Google Analytics",
+    "technologies": [
+      {
+        "name": "Google Tag Manager",
+        "version": null,
+        "categories": [
+          "Tag managers"
+        ],
+        "confidence": 100,
+        "website": "https://www.google.com/tagmanager",
+        "source": "website",
+        "evidence": "html, hint, inline"
+      },
+      {
+        "name": "Gutenberg",
+        "version": "24.6.0",
+        "categories": [
+          "WordPress plugins",
+          "Editors"
+        ],
+        "confidence": 100,
+        "website": "https://github.com/WordPress/gutenberg",
+        "source": "website",
+        "evidence": "scriptSrc, dom"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "MySQL",
+        "version": null,
+        "categories": [
+          "Databases"
+        ],
+        "confidence": 100,
+        "website": "https://mysql.com",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "WordPress"
+      },
+      {
+        "name": "Nginx",
+        "version": null,
+        "categories": [
+          "Web servers",
+          "Reverse proxies"
+        ],
+        "confidence": 100,
+        "website": "https://nginx.org/en",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "PHP",
+        "version": null,
+        "categories": [
+          "Programming languages"
+        ],
+        "confidence": 100,
+        "website": "https://php.net",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "WordPress"
+      },
+      {
+        "name": "Priority Hints",
+        "version": null,
+        "categories": [
+          "Performance"
+        ],
+        "confidence": 100,
+        "website": "https://wicg.github.io/priority-hints/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "RSS",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.rssboard.org/rss-specification",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "WordPress",
+        "version": "7.3",
+        "categories": [
+          "CMS",
+          "Blogs"
+        ],
+        "confidence": 100,
+        "website": "https://wordpress.org",
+        "source": "website",
+        "evidence": "meta, headers, dom"
+      },
+      {
+        "name": "WordPress Block Editor",
+        "version": null,
+        "categories": [
+          "Page builders"
+        ],
+        "confidence": 100,
+        "website": "https://wordpress.org/gutenberg/",
+        "source": "website",
+        "evidence": "html"
+      },
+      {
+        "name": "WordPress Site Editor",
+        "version": null,
+        "categories": [
+          "Page builders"
+        ],
+        "confidence": 100,
+        "website": "https://wordpress.org/documentation/article/site-editor/",
+        "source": "website",
+        "evidence": "html"
+      },
+      {
+        "name": "Google Analytics",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://google.com/analytics",
+        "source": "website",
+        "evidence": "tagManager"
+      }
+    ],
+    "byCategory": {
+      "cms": "WordPress; WordPress Block Editor; WordPress Site Editor",
+      "ecommerce": null,
+      "themesAndPlugins": "Gutenberg",
+      "analytics": "Google Analytics",
+      "tagManagers": "Google Tag Manager",
+      "advertising": null,
+      "marketing": null,
+      "liveChat": null,
+      "payments": null,
+      "frameworks": null,
+      "languages": "PHP",
+      "hosting": "Nginx",
+      "cdn": null,
+      "security": "HSTS",
+      "cookieCompliance": null,
+      "other": "Gutenberg; MySQL; Open Graph; Priority Hints; RSS",
+      "domainServices": null
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:08.599Z"
+  },
+  {
+    "input": "www.bigcommerce.com",
+    "domain": "bigcommerce.com",
+    "url": "https://www.bigcommerce.com/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "Commerce built for momentum. | BigCommerce",
+    "technologyCount": 47,
+    "technologyNames": "Adobe; Amazon SES; Amazon Web Services; Anthropic; Apple iCloud Mail; Atlassian Cloud; BigCommerce; Canva; Cart Functionality; Cloudflare; Cloudflare Bot Management; Docker; DocuSign; Drift; Emotion; GlobalSign; Google Cloud DNS; Google Font API; Google Workspace; HSTS; HTTP/3; HubSpot; Jamf; JetBrains; Linear; MailChimp; Makeswift; Meta; Microsoft 365; Miro; Next.js; Open Graph; OpenAI; Pendo; Radix UI; React; Salesforce; Segment; Slack; Stripe; Vercel; Webpack; Zoho; Google Ads; Google Ads Conversion Tracking; Google Tag Manager; Marketo",
+    "technologies": [
+      {
+        "name": "Adobe",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.adobe.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon SES",
+        "version": null,
+        "categories": [
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/ses/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon Web Services",
+        "version": null,
+        "categories": [
+          "PaaS"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/",
+        "source": "dns",
+        "evidence": "implied",
+        "impliedBy": "Amazon SES"
+      },
+      {
+        "name": "Anthropic",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://www.anthropic.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Apple iCloud Mail",
+        "version": null,
+        "categories": [
+          "Webmail"
+        ],
+        "confidence": 100,
+        "website": "https://www.apple.com/icloud/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Atlassian Cloud",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "BigCommerce",
+        "version": null,
+        "categories": [
+          "Ecommerce"
+        ],
+        "confidence": 100,
+        "website": "https://www.bigcommerce.com",
+        "source": "website",
+        "evidence": "scriptSrc, dom"
+      },
+      {
+        "name": "Canva",
+        "version": null,
+        "categories": [
+          "Page builders"
+        ],
+        "confidence": 100,
+        "website": "https://www.canva.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Cart Functionality",
+        "version": null,
+        "categories": [
+          "Ecommerce"
+        ],
+        "confidence": 100,
+        "website": "https://en.wikipedia.org/wiki/Shopping_cart_software",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Cloudflare",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Cloudflare Bot Management",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com/en-gb/products/bot-management/",
+        "source": "website",
+        "evidence": "cookies"
+      },
+      {
+        "name": "Docker",
+        "version": null,
+        "categories": [
+          "Containers"
+        ],
+        "confidence": 100,
+        "website": "https://www.docker.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.docusign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Drift",
+        "version": null,
+        "categories": [
+          "Live chat"
+        ],
+        "confidence": 100,
+        "website": "https://www.drift.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Emotion",
+        "version": null,
+        "categories": [
+          "JavaScript frameworks",
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://emotion.sh",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "GlobalSign",
+        "version": null,
+        "categories": [
+          "SSL/TLS certificate authorities"
+        ],
+        "confidence": 100,
+        "website": "https://www.globalsign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Cloud DNS",
+        "version": null,
+        "categories": [
+          "Hosting"
+        ],
+        "confidence": 100,
+        "website": "https://cloud.google.com/dns",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Font API",
+        "version": null,
+        "categories": [
+          "Font scripts"
+        ],
+        "confidence": 100,
+        "website": "https://fonts.google.com/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Google Workspace",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://workspace.google.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HTTP/3",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://httpwg.org/",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HubSpot",
+        "version": null,
+        "categories": [
+          "Marketing automation"
+        ],
+        "confidence": 100,
+        "website": "https://www.hubspot.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Jamf",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.jamf.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "JetBrains",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.jetbrains.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Linear",
+        "version": null,
+        "categories": [
+          "CRM"
+        ],
+        "confidence": 100,
+        "website": "https://linear.fi/hinnasto",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "MailChimp",
+        "version": null,
+        "categories": [
+          "Marketing automation",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://mailchimp.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Makeswift",
+        "version": null,
+        "categories": [
+          "Page builders"
+        ],
+        "confidence": 100,
+        "website": "https://www.makeswift.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Meta",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://about.meta.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Microsoft 365",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://www.microsoft.com/microsoft-365",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Miro",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://miro.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Next.js",
+        "version": null,
+        "categories": [
+          "JavaScript frameworks",
+          "Web frameworks",
+          "Web servers",
+          "Static site generator"
+        ],
+        "confidence": 100,
+        "website": "https://nextjs.org",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "OpenAI",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://openai.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Pendo",
+        "version": null,
+        "categories": [
+          "Analytics",
+          "User onboarding"
+        ],
+        "confidence": 100,
+        "website": "https://www.pendo.io",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Radix UI",
+        "version": null,
+        "categories": [
+          "UI frameworks"
+        ],
+        "confidence": 100,
+        "website": "https://www.radix-ui.com",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "React",
+        "version": null,
+        "categories": [
+          "JavaScript frameworks"
+        ],
+        "confidence": 100,
+        "website": "https://reactjs.org",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Next.js"
+      },
+      {
+        "name": "Salesforce",
+        "version": null,
+        "categories": [
+          "CRM"
+        ],
+        "confidence": 100,
+        "website": "https://www.salesforce.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Segment",
+        "version": null,
+        "categories": [
+          "Customer data platform"
+        ],
+        "confidence": 100,
+        "website": "https://segment.com",
+        "source": "website",
+        "evidence": "dns, hint"
+      },
+      {
+        "name": "Slack",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://slack.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Stripe",
+        "version": null,
+        "categories": [
+          "Payment processors"
+        ],
+        "confidence": 100,
+        "website": "https://stripe.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Vercel",
+        "version": null,
+        "categories": [
+          "PaaS"
+        ],
+        "confidence": 100,
+        "website": "https://vercel.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Webpack",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://webpack.js.org/",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Next.js"
+      },
+      {
+        "name": "Zoho",
+        "version": null,
+        "categories": [
+          "CRM"
+        ],
+        "confidence": 100,
+        "website": "https://www.zoho.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Ads",
+        "version": null,
+        "categories": [
+          "Advertising"
+        ],
+        "confidence": 50,
+        "website": "https://ads.google.com",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Google Ads Conversion Tracking"
+      },
+      {
+        "name": "Google Ads Conversion Tracking",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 50,
+        "website": "https://support.google.com/google-ads/answer/1722022",
+        "source": "website",
+        "evidence": "hint"
+      },
+      {
+        "name": "Google Tag Manager",
+        "version": null,
+        "categories": [
+          "Tag managers"
+        ],
+        "confidence": 50,
+        "website": "https://www.google.com/tagmanager",
+        "source": "website",
+        "evidence": "hint"
+      },
+      {
+        "name": "Marketo",
+        "version": null,
+        "categories": [
+          "Marketing automation"
+        ],
+        "confidence": 50,
+        "website": "https://www.marketo.com",
+        "source": "website",
+        "evidence": "hint"
+      }
+    ],
+    "byCategory": {
+      "cms": "Makeswift",
+      "ecommerce": "BigCommerce; Cart Functionality",
+      "themesAndPlugins": null,
+      "analytics": "Google Ads Conversion Tracking",
+      "tagManagers": "Google Tag Manager",
+      "advertising": "Google Ads",
+      "marketing": "Segment; Marketo",
+      "liveChat": null,
+      "payments": null,
+      "frameworks": "Emotion; Next.js; Radix UI; React",
+      "languages": null,
+      "hosting": "Next.js; Vercel",
+      "cdn": "Cloudflare",
+      "security": "Cloudflare Bot Management; HSTS",
+      "cookieCompliance": null,
+      "other": "Emotion; Google Font API; HTTP/3; Open Graph; Webpack",
+      "domainServices": "Adobe; Amazon SES; Amazon Web Services; Anthropic; Apple iCloud Mail; Atlassian Cloud; Canva; Docker; DocuSign; Drift; GlobalSign; Google Cloud DNS; Google Workspace; HubSpot; Jamf; JetBrains; Linear; MailChimp; Meta; Microsoft 365; Miro; OpenAI; Pendo; Salesforce; Slack; Stripe; Zoho"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:08.233Z"
+  },
+  {
+    "input": "www.joomla.org",
+    "domain": "joomla.org",
+    "url": "https://www.joomla.org/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "Joomla Content Management System (CMS) - try it! It's free!",
+    "technologyCount": 17,
+    "technologyNames": "Awesomplete; Cloudflare; Cloudflare Browser Insights; Cloudflare DNS; Google Font API; Google Tag Manager; Google Workspace; hCaptcha; HSTS; Joomla; LiteSpeed; Open Graph; PHP; Priority Hints; YouTube; Google Analytics; Pingdom RUM",
+    "technologies": [
+      {
+        "name": "Awesomplete",
+        "version": null,
+        "categories": [
+          "Search engines"
+        ],
+        "confidence": 100,
+        "website": "https://leaverou.github.io/awesomplete/",
+        "source": "website",
+        "evidence": "html"
+      },
+      {
+        "name": "Cloudflare",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com",
+        "source": "website",
+        "evidence": "headers, dns"
+      },
+      {
+        "name": "Cloudflare Browser Insights",
+        "version": null,
+        "categories": [
+          "Analytics",
+          "RUM"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com",
+        "source": "website",
+        "evidence": "scriptSrc"
+      },
+      {
+        "name": "Cloudflare DNS",
+        "version": null,
+        "categories": [
+          "Hosting"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com/application-services/products/dns/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Font API",
+        "version": null,
+        "categories": [
+          "Font scripts"
+        ],
+        "confidence": 100,
+        "website": "https://fonts.google.com/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Google Tag Manager",
+        "version": null,
+        "categories": [
+          "Tag managers"
+        ],
+        "confidence": 100,
+        "website": "https://www.google.com/tagmanager",
+        "source": "website",
+        "evidence": "html, inline"
+      },
+      {
+        "name": "Google Workspace",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://workspace.google.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "hCaptcha",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.hcaptcha.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Joomla",
+        "version": null,
+        "categories": [
+          "CMS"
+        ],
+        "confidence": 100,
+        "website": "https://www.joomla.org/",
+        "source": "website",
+        "evidence": "meta"
+      },
+      {
+        "name": "LiteSpeed",
+        "version": null,
+        "categories": [
+          "Web servers"
+        ],
+        "confidence": 100,
+        "website": "https://litespeedtech.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "PHP",
+        "version": null,
+        "categories": [
+          "Programming languages"
+        ],
+        "confidence": 100,
+        "website": "https://php.net",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Joomla"
+      },
+      {
+        "name": "Priority Hints",
+        "version": null,
+        "categories": [
+          "Performance"
+        ],
+        "confidence": 100,
+        "website": "https://wicg.github.io/priority-hints/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "YouTube",
+        "version": null,
+        "categories": [
+          "Video players"
+        ],
+        "confidence": 100,
+        "website": "https://www.youtube.com",
+        "source": "website",
+        "evidence": "html, dom"
+      },
+      {
+        "name": "Google Analytics",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://google.com/analytics",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Pingdom RUM",
+        "version": null,
+        "categories": [
+          "RUM"
+        ],
+        "confidence": 50,
+        "website": "https://www.pingdom.com/real-user-monitoring/",
+        "source": "website",
+        "evidence": "inline"
+      }
+    ],
+    "byCategory": {
+      "cms": "Joomla",
+      "ecommerce": null,
+      "themesAndPlugins": null,
+      "analytics": "Cloudflare Browser Insights; Google Analytics; Pingdom RUM",
+      "tagManagers": "Google Tag Manager",
+      "advertising": null,
+      "marketing": null,
+      "liveChat": null,
+      "payments": null,
+      "frameworks": null,
+      "languages": "PHP",
+      "hosting": "LiteSpeed",
+      "cdn": "Cloudflare",
+      "security": "hCaptcha; HSTS",
+      "cookieCompliance": null,
+      "other": "Awesomplete; Google Font API; Open Graph; Priority Hints; YouTube",
+      "domainServices": "Cloudflare DNS; Google Workspace"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:08.523Z"
+  },
+  {
+    "input": "www.drupal.org",
+    "domain": "drupal.org",
+    "url": "https://new.drupal.org/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "Drupal.org | The Open Source CMS for Digital Innovation",
+    "technologyCount": 14,
+    "technologyNames": "Amazon SES; Amazon Web Services; Apache HTTP Server; Atlassian Cloud; Drupal 11; GlobalSign; Google Tag Manager; HSTS; jQuery; Open Graph; PHP; Varnish; Google Analytics; Hotjar",
+    "technologies": [
+      {
+        "name": "Amazon SES",
+        "version": null,
+        "categories": [
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/ses/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon Web Services",
+        "version": null,
+        "categories": [
+          "PaaS"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/",
+        "source": "dns",
+        "evidence": "implied",
+        "impliedBy": "Amazon SES"
+      },
+      {
+        "name": "Apache HTTP Server",
+        "version": null,
+        "categories": [
+          "Web servers"
+        ],
+        "confidence": 100,
+        "website": "https://httpd.apache.org/",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Atlassian Cloud",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Drupal",
+        "version": "11",
+        "categories": [
+          "CMS"
+        ],
+        "confidence": 100,
+        "website": "https://www.drupal.org/",
+        "source": "website",
+        "evidence": "meta, headers"
+      },
+      {
+        "name": "GlobalSign",
+        "version": null,
+        "categories": [
+          "SSL/TLS certificate authorities"
+        ],
+        "confidence": 100,
+        "website": "https://www.globalsign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Tag Manager",
+        "version": null,
+        "categories": [
+          "Tag managers"
+        ],
+        "confidence": 100,
+        "website": "https://www.google.com/tagmanager",
+        "source": "website",
+        "evidence": "html"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "jQuery",
+        "version": null,
+        "categories": [
+          "JavaScript libraries"
+        ],
+        "confidence": 100,
+        "website": "https://jquery.com",
+        "source": "website",
+        "evidence": "scriptSrc"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "PHP",
+        "version": null,
+        "categories": [
+          "Programming languages"
+        ],
+        "confidence": 100,
+        "website": "https://php.net",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Drupal"
+      },
+      {
+        "name": "Varnish",
+        "version": null,
+        "categories": [
+          "Caching"
+        ],
+        "confidence": 100,
+        "website": "https://www.varnish-cache.org",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Google Analytics",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://google.com/analytics",
+        "source": "website",
+        "evidence": "tagManager"
+      },
+      {
+        "name": "Hotjar",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 75,
+        "website": "https://www.hotjar.com",
+        "source": "website",
+        "evidence": "tagManager"
+      }
+    ],
+    "byCategory": {
+      "cms": "Drupal",
+      "ecommerce": null,
+      "themesAndPlugins": null,
+      "analytics": "Google Analytics; Hotjar",
+      "tagManagers": "Google Tag Manager",
+      "advertising": null,
+      "marketing": null,
+      "liveChat": null,
+      "payments": null,
+      "frameworks": "jQuery",
+      "languages": "PHP",
+      "hosting": "Apache HTTP Server",
+      "cdn": null,
+      "security": "HSTS",
+      "cookieCompliance": null,
+      "other": "Open Graph; Varnish",
+      "domainServices": "Amazon SES; Amazon Web Services; Atlassian Cloud; GlobalSign"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:08.663Z"
+  },
+  {
+    "input": "www.figma.com",
+    "domain": "figma.com",
+    "url": "https://www.figma.com/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "Figma: The collaborative canvas for design, code, and AI",
+    "technologyCount": 37,
+    "technologyNames": "Adobe; Amazon CloudFront; Amazon Route 53; Amazon Web Services; Anthropic; Apple iCloud Mail; Atlassian Cloud; Box; Cloudflare; Cursor; DocuSign; Drift; Dropbox; Emotion; Figma; Google Workspace; HSTS; HTTP/3; Linear; Microsoft 365; MongoDB Atlas; Netlify; Notion; Open Graph; OpenAI; Postman; Priority Hints; PWA; Sanity; Sanity.io; Segment; Stripe; Twilio; Wiz; Zapier; Zendesk; Zoom",
+    "technologies": [
+      {
+        "name": "Adobe",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.adobe.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon CloudFront",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/cloudfront/",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Amazon Route 53",
+        "version": null,
+        "categories": [
+          "Hosting"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/route53/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon Web Services",
+        "version": null,
+        "categories": [
+          "PaaS"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Anthropic",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://www.anthropic.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Apple iCloud Mail",
+        "version": null,
+        "categories": [
+          "Webmail"
+        ],
+        "confidence": 100,
+        "website": "https://www.apple.com/icloud/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Atlassian Cloud",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Box",
+        "version": null,
+        "categories": [
+          "Digital asset management"
+        ],
+        "confidence": 100,
+        "website": "https://www.box.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Cloudflare",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://www.cloudflare.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Cursor",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://www.cursor.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "DocuSign",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.docusign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Drift",
+        "version": null,
+        "categories": [
+          "Live chat"
+        ],
+        "confidence": 100,
+        "website": "https://www.drift.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Dropbox",
+        "version": null,
+        "categories": [
+          "Digital asset management"
+        ],
+        "confidence": 100,
+        "website": "https://www.dropbox.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Emotion",
+        "version": null,
+        "categories": [
+          "JavaScript frameworks",
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://emotion.sh",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Figma",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.figma.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Google Workspace",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://workspace.google.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "HTTP/3",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://httpwg.org/",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Linear",
+        "version": null,
+        "categories": [
+          "CRM"
+        ],
+        "confidence": 100,
+        "website": "https://linear.fi/hinnasto",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Microsoft 365",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://www.microsoft.com/microsoft-365",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "MongoDB Atlas",
+        "version": null,
+        "categories": [
+          "Databases"
+        ],
+        "confidence": 100,
+        "website": "https://www.mongodb.com/atlas",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Netlify",
+        "version": null,
+        "categories": [
+          "PaaS",
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://www.netlify.com/",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Notion",
+        "version": null,
+        "categories": [
+          "Page builders"
+        ],
+        "confidence": 100,
+        "website": "https://notion.so",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "OpenAI",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://openai.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Postman",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.postman.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Priority Hints",
+        "version": null,
+        "categories": [
+          "Performance"
+        ],
+        "confidence": 100,
+        "website": "https://wicg.github.io/priority-hints/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "PWA",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://web.dev/progressive-web-apps/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Sanity",
+        "version": null,
+        "categories": [
+          "CMS"
+        ],
+        "confidence": 100,
+        "website": "https://www.sanity.io",
+        "source": "website",
+        "evidence": "headers, dom"
+      },
+      {
+        "name": "Sanity.io",
+        "version": null,
+        "categories": [
+          "CMS"
+        ],
+        "confidence": 100,
+        "website": "https://www.sanity.io",
+        "source": "website",
+        "evidence": "headers, dom, hint, inline"
+      },
+      {
+        "name": "Segment",
+        "version": null,
+        "categories": [
+          "Customer data platform"
+        ],
+        "confidence": 100,
+        "website": "https://segment.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Stripe",
+        "version": null,
+        "categories": [
+          "Payment processors"
+        ],
+        "confidence": 100,
+        "website": "https://stripe.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Twilio",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.twilio.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Wiz",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.wiz.io",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Zapier",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://zapier.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Zendesk",
+        "version": null,
+        "categories": [
+          "Documentation",
+          "Issue trackers",
+          "Live chat"
+        ],
+        "confidence": 100,
+        "website": "https://zendesk.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Zoom",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.zoom.com",
+        "source": "dns",
+        "evidence": "dns"
+      }
+    ],
+    "byCategory": {
+      "cms": "Sanity; Sanity.io",
+      "ecommerce": null,
+      "themesAndPlugins": null,
+      "analytics": null,
+      "tagManagers": null,
+      "advertising": null,
+      "marketing": null,
+      "liveChat": null,
+      "payments": null,
+      "frameworks": "Emotion",
+      "languages": null,
+      "hosting": "Netlify",
+      "cdn": "Amazon CloudFront; Netlify",
+      "security": "HSTS",
+      "cookieCompliance": null,
+      "other": "Emotion; HTTP/3; Open Graph; Priority Hints; PWA",
+      "domainServices": "Adobe; Amazon Route 53; Amazon Web Services; Anthropic; Apple iCloud Mail; Atlassian Cloud; Box; Cloudflare; Cursor; DocuSign; Drift; Dropbox; Figma; Google Workspace; Linear; Microsoft 365; MongoDB Atlas; Notion; OpenAI; Postman; Segment; Stripe; Twilio; Wiz; Zapier; Zendesk; Zoom"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:09.053Z"
+  },
+  {
+    "input": "www.gymshark.com",
+    "domain": "gymshark.com",
+    "url": "https://www.gymshark.com/",
+    "status": "ok",
+    "httpStatus": 200,
+    "pageTitle": "Gymshark Official Store - Gym Clothes & Workout Clothes",
+    "technologyCount": 34,
+    "technologyNames": "Adobe; Afterpay; Algolia; Amazon CloudFront; Amazon Route 53; Amazon Web Services; Anthropic; Apple iCloud Mail; Atlassian Cloud; Cart Functionality; Contentful; Dynamic Yield; Figma; GlobalSign; HackerOne; HSTS; Jamf; Linkedin Insight Tag; Loop Returns; Meta; Microsoft 365; Mixpanel; Next.js; Notion; OneTrust; Open Graph; OpenAI; PWA; React; Webpack; Wrike; Zoom; mParticle; Shopify",
+    "technologies": [
+      {
+        "name": "Adobe",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.adobe.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Afterpay",
+        "version": null,
+        "categories": [
+          "Payment processors",
+          "Buy now pay later"
+        ],
+        "confidence": 100,
+        "website": "https://www.afterpay.com/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Algolia",
+        "version": null,
+        "categories": [
+          "Search engines"
+        ],
+        "confidence": 100,
+        "website": "https://www.algolia.com",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Amazon CloudFront",
+        "version": null,
+        "categories": [
+          "CDN"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/cloudfront/",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Amazon Route 53",
+        "version": null,
+        "categories": [
+          "Hosting"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/route53/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Amazon Web Services",
+        "version": null,
+        "categories": [
+          "PaaS"
+        ],
+        "confidence": 100,
+        "website": "https://aws.amazon.com/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Anthropic",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://www.anthropic.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Apple iCloud Mail",
+        "version": null,
+        "categories": [
+          "Webmail"
+        ],
+        "confidence": 100,
+        "website": "https://www.apple.com/icloud/",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Atlassian Cloud",
+        "version": null,
+        "categories": [
+          "Development"
+        ],
+        "confidence": 100,
+        "website": "https://www.atlassian.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Cart Functionality",
+        "version": null,
+        "categories": [
+          "Ecommerce"
+        ],
+        "confidence": 100,
+        "website": "https://en.wikipedia.org/wiki/Shopping_cart_software",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Contentful",
+        "version": null,
+        "categories": [
+          "CMS"
+        ],
+        "confidence": 100,
+        "website": "https://www.contentful.com",
+        "source": "website",
+        "evidence": "html"
+      },
+      {
+        "name": "Dynamic Yield",
+        "version": null,
+        "categories": [
+          "A/B Testing",
+          "Personalisation"
+        ],
+        "confidence": 100,
+        "website": "https://www.dynamicyield.com",
+        "source": "website",
+        "evidence": "scriptSrc"
+      },
+      {
+        "name": "Figma",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.figma.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "GlobalSign",
+        "version": null,
+        "categories": [
+          "SSL/TLS certificate authorities"
+        ],
+        "confidence": 100,
+        "website": "https://www.globalsign.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "HackerOne",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.hackerone.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "HSTS",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Jamf",
+        "version": null,
+        "categories": [
+          "Security"
+        ],
+        "confidence": 100,
+        "website": "https://www.jamf.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Linkedin Insight Tag",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 100,
+        "website": "https://business.linkedin.com/marketing-solutions/insight-tag",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Loop Returns",
+        "version": null,
+        "categories": [
+          "Returns"
+        ],
+        "confidence": 100,
+        "website": "https://www.loopreturns.com",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "Meta",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://about.meta.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Microsoft 365",
+        "version": null,
+        "categories": [
+          "Webmail",
+          "Email"
+        ],
+        "confidence": 100,
+        "website": "https://www.microsoft.com/microsoft-365",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Mixpanel",
+        "version": null,
+        "categories": [
+          "Analytics"
+        ],
+        "confidence": 100,
+        "website": "https://mixpanel.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Next.js",
+        "version": null,
+        "categories": [
+          "JavaScript frameworks",
+          "Web frameworks",
+          "Web servers",
+          "Static site generator"
+        ],
+        "confidence": 100,
+        "website": "https://nextjs.org",
+        "source": "website",
+        "evidence": "headers"
+      },
+      {
+        "name": "Notion",
+        "version": null,
+        "categories": [
+          "Page builders"
+        ],
+        "confidence": 100,
+        "website": "https://notion.so",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "OneTrust",
+        "version": null,
+        "categories": [
+          "Cookie compliance"
+        ],
+        "confidence": 100,
+        "website": "https://www.onetrust.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Open Graph",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://ogp.me",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "OpenAI",
+        "version": null,
+        "categories": [
+          "Artificial Intelligence"
+        ],
+        "confidence": 100,
+        "website": "https://openai.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "PWA",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://web.dev/progressive-web-apps/",
+        "source": "website",
+        "evidence": "dom"
+      },
+      {
+        "name": "React",
+        "version": null,
+        "categories": [
+          "JavaScript frameworks"
+        ],
+        "confidence": 100,
+        "website": "https://reactjs.org",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Next.js"
+      },
+      {
+        "name": "Webpack",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://webpack.js.org/",
+        "source": "website",
+        "evidence": "implied",
+        "impliedBy": "Next.js"
+      },
+      {
+        "name": "Wrike",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.wrike.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "Zoom",
+        "version": null,
+        "categories": [
+          "Miscellaneous"
+        ],
+        "confidence": 100,
+        "website": "https://www.zoom.com",
+        "source": "dns",
+        "evidence": "dns"
+      },
+      {
+        "name": "mParticle",
+        "version": null,
+        "categories": [
+          "Customer data platform"
+        ],
+        "confidence": 50,
+        "website": "https://www.mparticle.com",
+        "source": "website",
+        "evidence": "inline"
+      },
+      {
+        "name": "Shopify",
+        "version": null,
+        "categories": [
+          "Ecommerce"
+        ],
+        "confidence": 50,
+        "website": "https://shopify.com",
+        "source": "website",
+        "evidence": "dom"
+      }
+    ],
+    "byCategory": {
+      "cms": "Contentful",
+      "ecommerce": "Cart Functionality; Shopify",
+      "themesAndPlugins": null,
+      "analytics": "Linkedin Insight Tag",
+      "tagManagers": null,
+      "advertising": null,
+      "marketing": "Dynamic Yield; mParticle",
+      "liveChat": null,
+      "payments": "Afterpay",
+      "frameworks": "Next.js; React",
+      "languages": null,
+      "hosting": "Next.js",
+      "cdn": "Amazon CloudFront",
+      "security": "HSTS",
+      "cookieCompliance": null,
+      "other": "Algolia; Loop Returns; Open Graph; PWA; Webpack",
+      "domainServices": "Adobe; Amazon Route 53; Amazon Web Services; Anthropic; Apple iCloud Mail; Atlassian Cloud; Figma; GlobalSign; HackerOne; Jamf; Meta; Microsoft 365; Mixpanel; Notion; OneTrust; OpenAI; Wrike; Zoom"
+    },
+    "error": null,
+    "scrapedAt": "2026-12-17T12:16:09.417Z"
+  },
+  {
+    "input": "10.0.0.1",
+    "domain": null,
+    "url": null,
+    "status": "invalid-input",
+    "httpStatus": null,
+    "pageTitle": null,
+    "technologyCount": 0,
+    "technologyNames": null,
+    "technologies": [],
+    "byCategory": null,
+    "error": "IP address",
+    "scrapedAt": "2026-12-17T12:16:09.505Z"
+  }
+]
